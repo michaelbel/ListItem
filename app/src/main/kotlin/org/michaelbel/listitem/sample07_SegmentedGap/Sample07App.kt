@@ -70,6 +70,7 @@ fun Sample07App() {
 
             Slider(
                 state = sliderState,
+                onValueChange = { sliderState.value = it },
                 modifier = Modifier.padding(horizontal = 32.dp),
                 interactionSource = interactionSource,
                 thumb = { state ->
