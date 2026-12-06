@@ -49,6 +49,7 @@ fun Sample03App() {
             TopAppBar(
                 title = { Text("ListItem Expressive Checked") },
                 colors = TopAppBarDefaults.topAppBarColors(
+                    containerColor = MaterialTheme.colorScheme.background,
                     scrolledContainerColor = MaterialTheme.colorScheme.surfaceContainer
                 ),
                 scrollBehavior = scrollBehavior

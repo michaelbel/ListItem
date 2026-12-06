@@ -49,6 +49,7 @@ fun Sample06App() {
             TopAppBar(
                 title = { Text("SegmentedListItem Checked") },
                 colors = TopAppBarDefaults.topAppBarColors(
+                    containerColor = MaterialTheme.colorScheme.background,
                     scrolledContainerColor = MaterialTheme.colorScheme.surfaceContainer
                 ),
                 scrollBehavior = scrollBehavior

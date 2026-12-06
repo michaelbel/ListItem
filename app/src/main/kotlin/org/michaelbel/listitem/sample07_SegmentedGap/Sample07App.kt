@@ -60,6 +60,7 @@ fun Sample07App() {
             TopAppBar(
                 title = { Text("SegmentedGap") },
                 colors = TopAppBarDefaults.topAppBarColors(
+                    containerColor = MaterialTheme.colorScheme.background,
                     scrolledContainerColor = MaterialTheme.colorScheme.surfaceContainer
                 ),
                 scrollBehavior = scrollBehavior

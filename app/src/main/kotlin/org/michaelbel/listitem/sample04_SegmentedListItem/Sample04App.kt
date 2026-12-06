@@ -33,6 +33,7 @@ fun Sample04App() {
             TopAppBar(
                 title = { Text("SegmentedListItem") },
                 colors = TopAppBarDefaults.topAppBarColors(
+                    containerColor = MaterialTheme.colorScheme.background,
                     scrolledContainerColor = MaterialTheme.colorScheme.surfaceContainer
                 ),
                 scrollBehavior = scrollBehavior

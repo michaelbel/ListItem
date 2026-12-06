@@ -67,6 +67,7 @@ fun MainActivityContent() {
                         TopAppBar(
                             title = { Text(text = "ListItem Samples") },
                             colors = TopAppBarDefaults.topAppBarColors(
+                                containerColor = MaterialTheme.colorScheme.background,
                                 scrolledContainerColor = MaterialTheme.colorScheme.surfaceContainer
                             ),
                             scrollBehavior = scrollBehavior
