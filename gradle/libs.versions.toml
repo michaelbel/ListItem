@@ -1,6 +1,7 @@
 [versions]
 min-sdk = "34"
-compile-sdk = "37"
+compile-sdk-major = "37"
+compile-sdk-minor = "2"
 target-sdk = "37"
 jdk = "21"
 agp = "9.5.3"

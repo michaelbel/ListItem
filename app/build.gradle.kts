@@ -15,7 +15,11 @@ kotlin {
 
 android {
     namespace = "org.michaelbel.listitem"
-    compileSdk = libs.versions.compile.sdk.get().toInt()
+    compileSdk {
+        version = release(libs.versions.compile.sdk.major.get().toInt()) {
+            minorApiLevel = libs.versions.compile.sdk.minor.get().toInt()
+        }
+    }
 
     defaultConfig {
         applicationId = "org.michaelbel.listitem"
