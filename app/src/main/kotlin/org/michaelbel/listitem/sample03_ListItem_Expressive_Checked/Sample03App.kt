@@ -1,4 +1,4 @@
-package org.michaelbel.listitem.sample04_ListItem_Expressive_Checked
+package org.michaelbel.listitem.sample03_ListItem_Expressive_Checked
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.PaddingValues
@@ -32,7 +32,7 @@ import androidx.compose.ui.unit.dp
 import org.michaelbel.listitem.SectionLabel
 
 @Composable
-fun Sample04App() {
+fun Sample03App() {
     val scrollBehavior = TopAppBarDefaults.pinnedScrollBehavior()
 
     var wifiChecked by rememberSaveable { mutableStateOf(true) }

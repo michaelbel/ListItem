@@ -1,4 +1,4 @@
-package org.michaelbel.listitem.sample03_ListItem_Expressive_Selected
+package org.michaelbel.listitem.sample02_ListItem_Expressive_Selected
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.PaddingValues
@@ -28,7 +28,7 @@ import androidx.compose.ui.unit.dp
 import org.michaelbel.listitem.SectionLabel
 
 @Composable
-fun Sample03App() {
+fun Sample02App() {
     val scrollBehavior = TopAppBarDefaults.pinnedScrollBehavior()
     var selectedTheme by rememberSaveable { mutableIntStateOf(0) }
 

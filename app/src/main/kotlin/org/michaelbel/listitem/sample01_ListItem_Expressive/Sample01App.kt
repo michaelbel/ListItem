@@ -1,4 +1,4 @@
-package org.michaelbel.listitem.sample02_ListItem_Expressive
+package org.michaelbel.listitem.sample01_ListItem_Expressive
 
 import android.widget.Toast
 import androidx.compose.foundation.background
@@ -42,7 +42,7 @@ import androidx.compose.ui.unit.dp
 import org.michaelbel.listitem.SectionLabel
 
 @Composable
-fun Sample02App() {
+fun Sample01App() {
     val scrollBehavior = TopAppBarDefaults.pinnedScrollBehavior()
     val context = LocalContext.current
 

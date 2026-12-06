@@ -1,4 +1,4 @@
-package org.michaelbel.listitem.sample08_SegmentedGap
+package org.michaelbel.listitem.sample07_SegmentedGap
 
 import androidx.compose.animation.core.animateDpAsState
 import androidx.compose.animation.core.spring
@@ -22,10 +22,10 @@ import androidx.compose.material3.Scaffold
 import androidx.compose.material3.SegmentedListItem
 import androidx.compose.material3.Slider
 import androidx.compose.material3.SliderDefaults
-import androidx.compose.material3.rememberSliderState
 import androidx.compose.material3.Text
 import androidx.compose.material3.TopAppBar
 import androidx.compose.material3.TopAppBarDefaults
+import androidx.compose.material3.rememberSliderState
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.remember
@@ -38,7 +38,7 @@ import org.michaelbel.listitem.SectionLabel
 import kotlin.math.roundToInt
 
 @Composable
-fun Sample08App() {
+fun Sample07App() {
     val scrollBehavior = TopAppBarDefaults.pinnedScrollBehavior()
 
     val gapSteps: List<Dp> = listOf(ListItemDefaults.SegmentedGap, 4.dp, 6.dp, 8.dp, 10.dp, 12.dp, 14.dp, 16.dp)

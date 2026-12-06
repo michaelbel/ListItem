@@ -1,4 +1,4 @@
-package org.michaelbel.listitem.sample06_SegmentedListItem_Selected
+package org.michaelbel.listitem.sample05_SegmentedListItem_Selected
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.PaddingValues
@@ -29,7 +29,7 @@ import androidx.compose.ui.unit.dp
 import org.michaelbel.listitem.SectionLabel
 
 @Composable
-fun Sample06App() {
+fun Sample05App() {
     val scrollBehavior = TopAppBarDefaults.pinnedScrollBehavior()
     var qualityIndex by rememberSaveable { mutableIntStateOf(1) }
 

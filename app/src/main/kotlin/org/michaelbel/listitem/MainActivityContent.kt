@@ -31,14 +31,13 @@ import androidx.compose.ui.input.nestedscroll.nestedScroll
 import androidx.compose.ui.unit.dp
 import androidx.navigation3.runtime.entryProvider
 import androidx.navigation3.ui.NavDisplay
-import org.michaelbel.listitem.sample01_ListItem.Sample01App
-import org.michaelbel.listitem.sample02_ListItem_Expressive.Sample02App
-import org.michaelbel.listitem.sample03_ListItem_Expressive_Selected.Sample03App
-import org.michaelbel.listitem.sample04_ListItem_Expressive_Checked.Sample04App
-import org.michaelbel.listitem.sample05_SegmentedListItem.Sample05App
-import org.michaelbel.listitem.sample06_SegmentedListItem_Selected.Sample06App
-import org.michaelbel.listitem.sample07_SegmentedListItem_Checked.Sample07App
-import org.michaelbel.listitem.sample08_SegmentedGap.Sample08App
+import org.michaelbel.listitem.sample01_ListItem_Expressive.Sample01App
+import org.michaelbel.listitem.sample02_ListItem_Expressive_Selected.Sample02App
+import org.michaelbel.listitem.sample03_ListItem_Expressive_Checked.Sample03App
+import org.michaelbel.listitem.sample04_SegmentedListItem.Sample04App
+import org.michaelbel.listitem.sample05_SegmentedListItem_Selected.Sample05App
+import org.michaelbel.listitem.sample06_SegmentedListItem_Checked.Sample06App
+import org.michaelbel.listitem.sample07_SegmentedGap.Sample07App
 
 private data object Home
 private data object Sample01
@@ -48,7 +47,6 @@ private data object Sample04
 private data object Sample05
 private data object Sample06
 private data object Sample07
-private data object Sample08
 
 @Composable
 fun MainActivityContent() {
@@ -90,24 +88,6 @@ fun MainActivityContent() {
                             SegmentedListItem(
                                 onClick = { backStack.add(Sample01) },
                                 overlineContent = { Text(text = "Sample 01") },
-                                shapes = ListItemDefaults.segmentedShapes(index = 0, count = 1),
-                                colors = ListItemDefaults.segmentedColors(
-                                    containerColor = MaterialTheme.colorScheme.surfaceContainerHighest
-                                ),
-                                content = { Text(text = "ListItem") }
-                            )
-                        }
-
-                        item {
-                            Spacer(
-                                modifier = Modifier.height(12.dp)
-                            )
-                        }
-
-                        item {
-                            SegmentedListItem(
-                                onClick = { backStack.add(Sample02) },
-                                overlineContent = { Text(text = "Sample 02") },
                                 shapes = ListItemDefaults.segmentedShapes(index = 0, count = 3),
                                 colors = ListItemDefaults.segmentedColors(
                                     containerColor = MaterialTheme.colorScheme.surfaceContainerHighest
@@ -115,11 +95,10 @@ fun MainActivityContent() {
                                 content = { Text(text = "ListItem Expressive") }
                             )
                         }
-
                         item {
                             SegmentedListItem(
-                                onClick = { backStack.add(Sample03) },
-                                overlineContent = { Text(text = "Sample 03") },
+                                onClick = { backStack.add(Sample02) },
+                                overlineContent = { Text(text = "Sample 02") },
                                 shapes = ListItemDefaults.segmentedShapes(index = 1, count = 3),
                                 colors = ListItemDefaults.segmentedColors(
                                     containerColor = MaterialTheme.colorScheme.surfaceContainerHighest
@@ -127,11 +106,10 @@ fun MainActivityContent() {
                                 content = { Text(text = "ListItem Expressive Selected") }
                             )
                         }
-
                         item {
                             SegmentedListItem(
-                                onClick = { backStack.add(Sample04) },
-                                overlineContent = { Text(text = "Sample 04") },
+                                onClick = { backStack.add(Sample03) },
+                                overlineContent = { Text(text = "Sample 03") },
                                 shapes = ListItemDefaults.segmentedShapes(index = 2, count = 3),
                                 colors = ListItemDefaults.segmentedColors(
                                     containerColor = MaterialTheme.colorScheme.surfaceContainerHighest
@@ -139,17 +117,15 @@ fun MainActivityContent() {
                                 content = { Text(text = "ListItem Expressive Checked") }
                             )
                         }
-
                         item {
                             Spacer(
                                 modifier = Modifier.height(12.dp)
                             )
                         }
-
                         item {
                             SegmentedListItem(
-                                onClick = { backStack.add(Sample05) },
-                                overlineContent = { Text(text = "Sample 05") },
+                                onClick = { backStack.add(Sample04) },
+                                overlineContent = { Text(text = "Sample 04") },
                                 shapes = ListItemDefaults.segmentedShapes(index = 0, count = 3),
                                 colors = ListItemDefaults.segmentedColors(
                                     containerColor = MaterialTheme.colorScheme.surfaceContainerHighest
@@ -157,11 +133,10 @@ fun MainActivityContent() {
                                 content = { Text(text = "SegmentedListItem") }
                             )
                         }
-
                         item {
                             SegmentedListItem(
-                                onClick = { backStack.add(Sample06) },
-                                overlineContent = { Text(text = "Sample 06") },
+                                onClick = { backStack.add(Sample05) },
+                                overlineContent = { Text(text = "Sample 05") },
                                 shapes = ListItemDefaults.segmentedShapes(index = 1, count = 3),
                                 colors = ListItemDefaults.segmentedColors(
                                     containerColor = MaterialTheme.colorScheme.surfaceContainerHighest
@@ -169,11 +144,10 @@ fun MainActivityContent() {
                                 content = { Text(text = "SegmentedListItem Selected") }
                             )
                         }
-
                         item {
                             SegmentedListItem(
-                                onClick = { backStack.add(Sample07) },
-                                overlineContent = { Text(text = "Sample 07") },
+                                onClick = { backStack.add(Sample06) },
+                                overlineContent = { Text(text = "Sample 06") },
                                 shapes = ListItemDefaults.segmentedShapes(index = 2, count = 3),
                                 colors = ListItemDefaults.segmentedColors(
                                     containerColor = MaterialTheme.colorScheme.surfaceContainerHighest
@@ -181,17 +155,15 @@ fun MainActivityContent() {
                                 content = { Text(text = "SegmentedListItem Checked") }
                             )
                         }
-
                         item {
                             Spacer(
                                 modifier = Modifier.height(12.dp)
                             )
                         }
-
                         item {
                             SegmentedListItem(
-                                onClick = { backStack.add(Sample08) },
-                                overlineContent = { Text(text = "Sample 08") },
+                                onClick = { backStack.add(Sample07) },
+                                overlineContent = { Text(text = "Sample 07") },
                                 shapes = ListItemDefaults.segmentedShapes(index = 0, count = 1),
                                 colors = ListItemDefaults.segmentedColors(
                                     containerColor = MaterialTheme.colorScheme.surfaceContainerHighest
@@ -209,7 +181,6 @@ fun MainActivityContent() {
             entry<Sample05> { Sample05App() }
             entry<Sample06> { Sample06App() }
             entry<Sample07> { Sample07App() }
-            entry<Sample08> { Sample08App() }
         }
     )
 }
